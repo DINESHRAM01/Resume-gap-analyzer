@@ -1,0 +1,26 @@
+JANE DOE
+Email: jane.doe@email.com | Phone: (555) 123-4567
+
+SUMMARY
+Experienced software developer with 5+ years in Python, JavaScript, and data analysis. Strong background in machine learning and REST APIs. Passionate about building scalable applications.
+
+SKILLS
+- Python, JavaScript, SQL, MongoDB
+- React, Node.js, Flask
+- Machine Learning, scikit-learn, data analysis
+- Git, Agile, Scrum
+- REST API, Docker, Linux
+
+EXPERIENCE
+Senior Developer | Tech Corp | 2020 - Present
+- Built ML pipelines for recommendation systems using Python and scikit-learn
+- Developed REST APIs with Flask and Node.js
+- Led agile sprints and code reviews
+
+Software Developer | Startup Inc | 2018 - 2020
+- Full stack development with React and Python
+- Database design and optimization (SQL, MongoDB)
+- CI/CD with Docker
+
+EDUCATION
+BS Computer Science | State University | 2018

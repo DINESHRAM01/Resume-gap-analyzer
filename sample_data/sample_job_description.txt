@@ -1,0 +1,22 @@
+Senior Data Scientist – Job Description
+
+We are looking for a Senior Data Scientist with strong Python and machine learning skills.
+
+Requirements:
+- 4+ years experience in Python, SQL, and data analysis
+- Proficiency in machine learning (scikit-learn, TensorFlow or PyTorch)
+- Experience with NLP and statistical modeling
+- Strong communication and presentation skills
+- Knowledge of Docker, AWS, and MLOps is a plus
+- Agile/Scrum experience
+
+Nice to have:
+- PhD or MS in Computer Science, Statistics, or related field
+- Experience with Kubernetes and REST APIs
+- Publication record in ML/NLP
+
+You will work on:
+- Building and deploying ML models
+- Data pipelines and ETL
+- A/B testing and experimentation
+- Collaborating with engineering and product teams
